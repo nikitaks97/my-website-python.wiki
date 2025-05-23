@@ -9,3 +9,11 @@ python install dependencies
 python -m pytest tests/ --cov=app 
 
 ![image](https://github.com/user-attachments/assets/a0962abb-dac6-4faa-9f57-28aaa7d3be7b)
+
+
+docker build image
+
+
+![image](https://github.com/user-attachments/assets/94e0d5a6-009e-4bea-abe6-cf94c230c72a)
+
+
