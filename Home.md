@@ -22,4 +22,11 @@ docker push
 ![image](https://github.com/user-attachments/assets/99a3db45-c3dc-4efd-8479-d5d819a97cc0)
 
 
+locally run the application
+
+
+![image](https://github.com/user-attachments/assets/92f8d75e-53d6-42a3-82c9-5d7042d53b9f)
+
+
+
 
