@@ -17,3 +17,9 @@ docker build image
 ![image](https://github.com/user-attachments/assets/94e0d5a6-009e-4bea-abe6-cf94c230c72a)
 
 
+docker push
+
+![image](https://github.com/user-attachments/assets/99a3db45-c3dc-4efd-8479-d5d819a97cc0)
+
+
+
