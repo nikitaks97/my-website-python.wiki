@@ -28,5 +28,8 @@ locally run the application
 ![image](https://github.com/user-attachments/assets/92f8d75e-53d6-42a3-82c9-5d7042d53b9f)
 
 
+docker run 
+
+![image](https://github.com/user-attachments/assets/94cf3487-fd85-4805-91dd-38172e8d7bdc)
 
 
